@@ -21,4 +21,4 @@ This script automates the fix by:
 To download and run the hibernation fix instantly, paste this into your terminal:
 
 ```bash
-curl -sSL [https://raw.githubusercontent.com/SudeKun/cachyos-personalization/main/power-management/btrfs-limine-hibernate.sh](https://raw.githubusercontent.com/YOUR-USERNAME/cachyos-personalization/main/power-management/btrfs-limine-hibernate.sh) | sudo bash
+curl -sSL [https://raw.githubusercontent.com/SudeKun/cachyos-personalization/main/power-management/btrfs-limine-hibernate.sh](https://raw.githubusercontent.com/SudeKun/cachyos-personalization/main/power-management/btrfs-limine-hibernate.sh) | sudo bash
